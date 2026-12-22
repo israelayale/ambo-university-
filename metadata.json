@@ -1,0 +1,6 @@
+{
+  "name": "Ambo University Woliso Campus Library Management System",
+  "description": "A comprehensive Web-Based Library Management System for Ambo University Woliso Campus with Admin, Librarian, Student, and Staff portals, book management, borrowing/returning, overdue tracking, reports, and MySQL/SQL backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
